@@ -235,7 +235,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);f
       <div class="chips">
         <span class="chip"><span data-i18n="chip_ver">最新版本</span> <b>v2.23.0</b></span>
         <span class="chip good"><span data-i18n="chip_db">病毒库</span> <b>2026-12-27</b></span>
-        <span class="chip"><span data-i18n="chip_size">安装包</span> <b>~64 MB</b></span>
+        <span class="chip"><span data-i18n="chip_size">安装包</span> <b>~18 MB</b></span>
         <span class="chip"><span data-i18n="chip_os">支持系统</span> <b>Windows 10 / 11</b></span>
       </div>
     </div>
@@ -291,10 +291,10 @@ footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);f
       <div class="dl-grid">
         <div class="dl-card main">
           <h3><span data-i18n="dl1_title">AegisScan 星盾 安装程序</span> <span class="ver">v2.23.0</span></h3>
-          <p data-i18n="dl1_p">包含主程序、独立恶性木马专杀与救援扫描器。自研安装向导，支持简体中文 / 繁体中文 / English。</p>
+          <p data-i18n="dl1_p">在线安装程序（约 19 MB）：先检测下载源，再自动下载并安装主程序与独立恶性木马专杀；支持简体中文 / 繁体中文 / English。</p>
           <div class="dl-meta">
             <span data-i18n="dl1_m1">Windows 10 / 11 x64</span>
-            <span data-i18n="dl1_m2">约 64 MB</span>
+            <span data-i18n="dl1_m2">约 18 MB</span>
             <span data-i18n="dl1_m3">病毒库 2026-12-27</span>
           </div>
           <div class="dl-actions">
@@ -302,7 +302,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);f
             <a class="btn ghost" href="download/AegisScan-Foxicidal-2.23.0.exe" download data-i18n="dl1_btn2">单独下载恶性木马专杀</a>
           </div>
           <div class="urlbox"><code>https://aegisscan.is-a.dev/download/AegisScan-Setup-2.23.0.exe</code><button type="button" onclick="copyText(this,'https://aegisscan.is-a.dev/download/AegisScan-Setup-2.23.0.exe')" data-i18n="copy">复制</button></div>
-          <div class="hash">SHA-256: <span id="sha1">44489ba93d3acd293e3a15a624e043a5fd2d2392927713e381b49f670a794504</span></div>
+          <div class="hash">SHA-256: <span id="sha1">10dc93c13f653b65acae8ab579587f2fb6ee1aed6c5337255cf1e05eb7b7c667</span></div>
         </div>
         <div class="dl-card">
           <h3><span data-i18n="dl2_title">恶性木马专杀（独立版）</span> <span class="ver">v2.23.0</span></h3>
@@ -404,8 +404,8 @@ const I18N = {
     f5_t:"安全日志", f5_p:"独立日志窗口，按大类汇总的表格视图：类型、时间、触发方式清晰可读，小白也能一眼看懂发生了什么。",
     f6_t:"简繁英三语", f6_p:"主程序、防护弹窗与安装程序完整支持简体中文、繁体中文与 English，切换后不残留中文。",
     dl_eyebrow:"Download", dl_h2:"下载", dl_p:"完全免费，无广告、无捆绑。下载后校验 SHA-256，双击即可安装或运行。",
-    dl1_title:"AegisScan 星盾 安装程序", dl1_p:"包含主程序、独立恶性木马专杀与救援扫描器。自研安装向导，支持简体中文 / 繁体中文 / English。",
-    dl1_m1:"Windows 10 / 11 x64", dl1_m2:"约 64 MB", dl1_m3:"病毒库 2026-12-27", dl1_btn:"下载安装程序", dl1_btn2:"单独下载恶性木马专杀",
+    dl1_title:"AegisScan 星盾 安装程序", dl1_p:"在线安装程序（约 19 MB）：先检测下载源，再自动下载并安装主程序与独立恶性木马专杀；支持简体中文 / 繁体中文 / English。",
+    dl1_m1:"Windows 10 / 11 x64", dl1_m2:"约 18 MB", dl1_m3:"病毒库 2026-12-27", dl1_btn:"下载安装程序", dl1_btn2:"单独下载恶性木马专杀",
     dl2_title:"恶性木马专杀（独立版）", dl2_p:"无需安装主程序，单文件双击即用。快速查杀 / 全盘查杀两种模式，专治银狐等恶性木马；所有处置先勾选确认、可回滚。",
     dl2_m1:"单文件绿色版", dl2_m2:"约 11 MB", dl2_m3:"简 / 繁 / 英", dl2_btn:"下载专杀工具", dl2_btn2:"了解能力",
     copy:"复制", sha1:"生成安装包后写入", sha2:"生成安装包后写入",
@@ -437,8 +437,8 @@ const I18N = {
     f5_t:"安全日誌", f5_p:"獨立日誌視窗，按大類彙總的表格檢視：類型、時間、觸發方式清晰可讀，新手也能一眼看懂發生了什麼。",
     f6_t:"簡繁英三語", f6_p:"主程式、防護彈窗與安裝程式完整支援簡體中文、繁體中文與 English，切換後不殘留中文。",
     dl_eyebrow:"Download", dl_h2:"下載", dl_p:"完全免費，無廣告、無捆綁。下載後校驗 SHA-256，雙擊即可安裝或執行。",
-    dl1_title:"AegisScan 星盾 安裝程式", dl1_p:"包含主程式、獨立惡性木馬專殺與救援掃描器。自研安裝精靈，支援簡體中文 / 繁體中文 / English。",
-    dl1_m1:"Windows 10 / 11 x64", dl1_m2:"約 64 MB", dl1_m3:"病毒庫 2026-12-27", dl1_btn:"下載安裝程式", dl1_btn2:"單獨下載惡性木馬專殺",
+    dl1_title:"AegisScan 星盾 安裝程式", dl1_p:"線上安裝程式（約 19 MB）：先檢測下載來源，再自動下載並安裝主程式與獨立惡性木馬專殺；支援簡體中文 / 繁體中文 / English。",
+    dl1_m1:"Windows 10 / 11 x64", dl1_m2:"約 18 MB", dl1_m3:"病毒庫 2026-12-27", dl1_btn:"下載安裝程式", dl1_btn2:"單獨下載惡性木馬專殺",
     dl2_title:"惡性木馬專殺（獨立版）", dl2_p:"無需安裝主程式，單檔雙擊即用。快速查殺 / 全盤查殺兩種模式，專治銀狐等惡性木馬；所有處置先勾選確認、可回滾。",
     dl2_m1:"單檔綠色版", dl2_m2:"約 11 MB", dl2_m3:"簡 / 繁 / 英", dl2_btn:"下載專殺工具", dl2_btn2:"了解能力",
     copy:"複製", sha1:"產生安裝包後寫入", sha2:"產生安裝包後寫入",
@@ -471,8 +471,8 @@ const I18N = {
     f5_t:"Security log", f5_p:"A dedicated log window with a category-summarized table view: type, time and trigger are clear enough for anyone to understand what happened.",
     f6_t:"Simplified, Traditional & English", f6_p:"The main app, protection alerts and installer fully support Simplified Chinese, Traditional Chinese and English with no leftover Chinese after switching.",
     dl_eyebrow:"Download", dl_h2:"Download", dl_p:"Completely free, no ads, no bundles. Verify the SHA-256 after downloading, then double-click to install or run.",
-    dl1_title:"AegisScan StarShield Setup", dl1_p:"Includes the main app, standalone trojan cleaner and rescue scanner. Custom installer with Simplified Chinese / Traditional Chinese / English.",
-    dl1_m1:"Windows 10 / 11 x64", dl1_m2:"~ 64 MB", dl1_m3:"Definitions 2026-12-27", dl1_btn:"Download Setup", dl1_btn2:"Download trojan cleaner only",
+    dl1_title:"AegisScan StarShield Setup", dl1_p:"Online setup (~ 19 MB): tests download sources first, then downloads and installs the main app and the standalone trojan cleaner automatically. Simplified Chinese / Traditional Chinese / English.",
+    dl1_m1:"Windows 10 / 11 x64", dl1_m2:"~ 18 MB", dl1_m3:"Definitions 2026-12-27", dl1_btn:"Download Setup", dl1_btn2:"Download trojan cleaner only",
     dl2_title:"Trojan Cleaner (standalone)", dl2_p:"No main app required — a single portable EXE. Quick / full scan modes for Silver Fox and similar trojans; nothing is cleaned unless you select and confirm, and changes are reversible.",
     dl2_m1:"Single portable EXE", dl2_m2:"~11 MB", dl2_m3:"zh-CN / zh-TW / EN", dl2_btn:"Download cleaner", dl2_btn2:"Learn more",
     copy:"Copy", sha1:"Written after the installer is built", sha2:"Written after the cleaner is built",

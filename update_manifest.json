@@ -6,6 +6,12 @@
     "free": true,
     "note_edition": "已完全免费：默认即为全功能版本，无需选择版本或输入产品密钥。"
   },
+  "payload": {
+    "version": "2.23.0",
+    "url": "https://aegisscan.is-a.dev/download/AegisScan-2.23.0-app.zip",
+    "size": 44586302,
+    "sha256": "83a78cfa03d7b973567f9064cabcc9596ceabea600c6ab9fb8d6a3df4beb7dd1"
+  },
   "online": {
     "version": "331"
   },
