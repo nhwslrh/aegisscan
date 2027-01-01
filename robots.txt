@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /download/
 
-Sitemap: https://aegisscan.top/sitemap.xml
+Sitemap: https://aegisscan.is-a.dev/sitemap.xml
